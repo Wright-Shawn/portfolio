@@ -68,7 +68,7 @@ timestamps. Synthetic workloads only, independently reconciled balances.
 - Zenodo: https://zenodo.org/records/18436622
 - ORCID: https://orcid.org/0009-0006-6043-9295
 - GitHub: https://github.com/Wright-Shawn
-- LinkedIn: https://www.linkedin.com/in/shawn-wright-waveframe
+- LinkedIn: https://www.linkedin.com/in/shawnwright-ai
 
 ## About
 
