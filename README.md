@@ -1,77 +1,61 @@
-# Shawn Wright — Portfolio
+I'm an independent researcher and systems builder based in South Carolina, and the founder of [Waveframe Labs](https://waveframelabs.org/).
 
-Independent builder of deterministic enforcement systems for AI-assisted work.
-Waveframe Labs is a hobby pursued seriously since July 2025: the idea came
-first, capability later. Everything below was built in the open record of
-issues, reviews, and releases, mostly from a phone before there was a laptop.
+My work explores how AI systems can operate reliably and autonomously while keeping decisions, authority, and evidence open to inspection. I'm particularly interested in the relationship between human judgment and deterministic systems.
 
-## Thesis
+[GitHub](https://github.com/Wright-Shawn) · [ORCID](https://orcid.org/0009-0006-6043-9295) · [Publications](https://waveframelabs.org/publications.html) · [LinkedIn](https://www.linkedin.com/in/shawnwright-ai)
 
-Evaluation is not authorization. AI systems increasingly propose actions;
-something deterministic should decide whether those actions are allowed to
-execute, and the authority enforced should provably match what a human
-approved, clause by clause. Unsupported meaning blocks issuance.
+## Selected engineering work
 
-## Selected work
+### Waveframe Ledger & Ledger Workspace
 
-### Waveframe Ledger
-Governance provenance and contract lineage for execution-boundary
-enforcement. Signing authenticates the approver and protects the recorded
-approval from edits. Ledger 0.9.4 and Ledger Workspace 0.2.0a6 on PyPI.
-- https://github.com/Waveframe-Labs/Waveframe-Ledger
-- https://pypi.org/project/governance-ledger/
+A toolkit for turning supported policy language into reviewable, versioned authority. Ledger preserves unresolved meaning rather than guessing. Workspace provides a local environment for reviewing and approving policies, with an export that another reviewer can verify.
+
+[Ledger source](https://github.com/Waveframe-Labs/Waveframe-Ledger) · [Ledger on PyPI](https://pypi.org/project/governance-ledger/) · [Workspace alpha on PyPI](https://pypi.org/project/waveframe-ledger-workspace/) · [Evaluation walkthrough](https://github.com/Waveframe-Labs/waveframe-ledger-evaluation)
 
 ### Waveframe Guard
-Policy-bound execution decisions before any system action occurs.
-Per-action spend thresholds enforced with approval escalation.
-Guard 0.19.1.
-- https://github.com/Waveframe-Labs/Waveframe-Guard
 
-### CRI-CORE and the contract compiler
-Deterministic enforcement kernel for structural run validation and atomic
-commit gating, with a governance policy compiler producing compiled
-contracts for the runtime.
-- https://github.com/Waveframe-Labs/CRI-CORE
-- https://github.com/Waveframe-Labs/cricore-contract-compiler
+A Python SDK that checks whether a proposed action is permitted before running the protected tool. It enforces policy at its wrapped execution boundary; actions taken through other paths are outside that boundary.
 
-### Stamp and PDF Forge
-Schema-agnostic artifact validation with deterministic diagnostics, and a
-publication engine converting governed Markdown into Scholar-ready PDFs.
-- https://github.com/Waveframe-Labs/Waveframe-Stamp
+[Source and documentation](https://github.com/Waveframe-Labs/Waveframe-Guard) · [PyPI](https://pypi.org/project/waveframe-guard/)
 
-### Aurora Workflow Orchestration
-Methodology for structured workflow topology and reproducibility
-guarantees in governed research.
-- https://github.com/Waveframe-Labs/Aurora-Workflow-Orchestration
+### CRI-CORE & Contract Compiler
 
-### Mission Control
-Personal delegation oversight for a team of AI agents: controller receipts
-as source of truth, doorbell wake routing, bounded delivery with claim
-ownership. Delivery proven live December 2026; wake acceptance in progress.
-Private repository, evidence in the operations record.
+The underlying enforcement components. The compiler translates structured policies into machine-readable contracts, and the kernel evaluates proposed actions against those contracts to produce a deterministic decision.
 
-### Silvanexum interop experiment
-External budget-enforcement adapter tested live against a third-party
-metering API, December 2026. Smoke and refusal passed; concurrency and
-hold-expiry boundary behavior documented and reported to the vendor with
-timestamps. Synthetic workloads only, independently reconciled balances.
+[CRI-CORE](https://github.com/Waveframe-Labs/CRI-CORE) · [Contract Compiler](https://github.com/Waveframe-Labs/cricore-contract-compiler)
 
-## Record
+### Stamp
 
-- 122 releases across 56 repositories (counted December 13, 2026)
-- Independent external review cycles with verdicts recorded in issues
-- Publications archived with DOIs on Zenodo
+A schema-agnostic tool for validating research artifact metadata and producing consistent, actionable diagnostics.
 
-## Links
+[Source and documentation](https://github.com/Waveframe-Labs/Waveframe-Stamp) · [PyPI](https://pypi.org/project/waveframe-stamp/)
 
-- Waveframe Labs: https://waveframelabs.org
-- Zenodo: https://zenodo.org/records/18436622
-- ORCID: https://orcid.org/0009-0006-6043-9295
-- GitHub: https://github.com/Wright-Shawn
-- LinkedIn: https://www.linkedin.com/in/shawnwright-ai
+### PDF Forge
 
-## About
+A document-building tool that converts Markdown into PDFs with checksums and build records. Optional bundles preserve source materials and assets for later inspection.
 
-Warehouse operations by day in South Carolina; systems builder the rest
-of the time. Interests: enforcement boundaries, agent coordination,
-offline-first tooling, and making authority auditable.
+*Development project.*
+
+## Research interests
+
+- AI governance, human authority, and accountable autonomous systems
+- Reproducibility, provenance, and the reliability of scientific evidence
+- Epistemology and AI-assisted research methodology
+- Complex systems, information, and emergent behavior
+
+### Research & publications
+
+My research includes methodological frameworks, technical specifications, and experimental demonstrations.
+
+- [Aurora Workflow Orchestration (AWO)](https://github.com/Waveframe-Labs/Aurora-Workflow-Orchestration) — foundational methodology for structuring reproducible AI-assisted research. Maintained as research documentation rather than an active workflow engine.
+- [Waveframe Labs publication archive](https://waveframelabs.org/publications.html) — research documents, specifications, demonstrations, and links to DOI-backed records.
+
+## About me
+
+My professional background is in industrial and warehouse operations. Outside of work, I pursue independent research and software engineering through Waveframe Labs, which I started in 2025. Much of the early work was developed from a phone before I had a laptop available.
+
+I use AI-assisted development alongside human review, testing, and documented decisions. I'm interested not just in what intelligent systems can do, but in how we can establish what they did, whether their claims hold up, and what they should be allowed to do.
+
+I'm open to thoughtful technical feedback, independent evaluation, and research collaboration.
+
+[Contact](mailto:swright@waveframelabs.org) · [Waveframe Labs](https://waveframelabs.org/)
