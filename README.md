@@ -52,7 +52,7 @@ My research includes methodological frameworks, technical specifications, and ex
 
 ## About me
 
-My professional background is in industrial and warehouse operations. Outside of work, I pursue independent research and software engineering through Waveframe Labs, which I started in 2025. Much of the early work was developed from a phone before I had a laptop available.
+My professional background is in industrial and warehouse operations. Outside of work, I pursue independent research and software engineering through Waveframe Labs, which I started in 2025.
 
 I use AI-assisted development alongside human review, testing, and documented decisions. I'm interested not just in what intelligent systems can do, but in how we can establish what they did, whether their claims hold up, and what they should be allowed to do.
 
