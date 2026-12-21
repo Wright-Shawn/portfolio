@@ -34,7 +34,7 @@ A schema-agnostic tool for validating research artifact metadata and producing c
 
 A document-building tool that converts Markdown into PDFs with checksums and build records. Optional bundles preserve source materials and assets for later inspection.
 
-*In development; public distribution is not yet confirmed.*
+*Development project.*
 
 ## Research interests
 
