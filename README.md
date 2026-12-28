@@ -26,7 +26,7 @@ The underlying enforcement components. The compiler translates structured polici
 
 ### Stamp
 
-A schema-agnostic tool for validating research artifact metadata and producing consistent, actionable diagnostics.
+A schema-agnostic tool for validating research artifact metadata and producing consistent, actionable diagnostics. The current release, 0.1.2 (December 2026), tightened validation honesty: malformed metadata now fails before schema evaluation, and a scan that checks no governed files warns that the pass establishes nothing.
 
 [Source and documentation](https://github.com/Waveframe-Labs/Waveframe-Stamp) · [PyPI](https://pypi.org/project/waveframe-stamp/)
 
