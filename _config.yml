@@ -1,4 +1,6 @@
-title: Shawn C. Wright
-description: Independent Researcher & Systems Builder
+title: Shawn Wright
+description: Independent researcher and systems builder. Software for human authority, approval evidence, and accountable AI systems.
+url: https://wright-shawn.github.io
+baseurl: /portfolio
 theme: jekyll-theme-cayman
 show_downloads: false
