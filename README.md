@@ -8,7 +8,7 @@ The answer I build toward is source fidelity. Approved authority should match en
 
 ### Waveframe Ledger & Ledger Workspace
 
-Ledger turns supported policy language into reviewable, versioned authority, preserving unresolved meaning instead of guessing. Workspace is the local environment where a person reviews and approves that policy clause by clause, signs the approval, and exports evidence another reviewer can verify. Signing authenticates the approver and protects the recorded approval from later edits; it does not by itself prove when the approval happened.
+Ledger turns supported policy language into reviewable, versioned authority, preserving unresolved meaning instead of guessing. Workspace is the local environment where a person reviews and approves that policy clause by clause, signs the approval, and exports evidence another reviewer can verify. Signing, verified against an independently trusted public key, authenticates the approver and protects the recorded approval from later edits; it does not by itself prove when the approval happened.
 
 Status: Ledger 0.9.4 and Workspace 0.2.0a6 (alpha) on PyPI. An independent reviewer read the public evaluation package and their feedback led to the shipped signing and cosigning work.
 
@@ -47,7 +47,7 @@ A document-building tool that converts Markdown into PDFs with checksums and bui
 - Four packages published on PyPI: [governance-ledger](https://pypi.org/project/governance-ledger/), [waveframe-ledger-workspace](https://pypi.org/project/waveframe-ledger-workspace/), [waveframe-guard](https://pypi.org/project/waveframe-guard/), and [waveframe-stamp](https://pypi.org/project/waveframe-stamp/).
 - A public [evaluation walkthrough](https://github.com/Waveframe-Labs/waveframe-ledger-evaluation) that a reviewer can run cold, with limits stated in the package.
 - Independent external review of the Ledger evaluation package, which produced concrete design changes that shipped.
-- External interoperability testing against a third-party system, in which a discrepancy was found, confirmed by the vendor, and fixed.
+- External interoperability testing against a third-party system, in which a discrepancy was found, confirmed by the provider, and reported fixed by the provider, with regression confirmation in progress.
 
 ## Research interests
 
@@ -58,7 +58,6 @@ A document-building tool that converts Markdown into PDFs with checksums and bui
 
 ### Research & publications
 
-- [Aurora Workflow Orchestration (AWO)](https://github.com/Waveframe-Labs/Aurora-Workflow-Orchestration): foundational methodology for structuring reproducible AI-assisted research. Maintained as research documentation rather than an active workflow engine.
 - [Waveframe Labs publication archive](https://waveframelabs.org/publications.html): research documents, specifications, demonstrations, and links to DOI-backed records.
 
 ## About
